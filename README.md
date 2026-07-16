@@ -1,4 +1,4 @@
-# CVM++ — Stack-Based Virtual Machine & Custom Compiler
+# CVM++ Stack-Based Virtual Machine & Custom Compiler
 
 > A lightweight scripting language built from scratch in C++. Raw source text goes in; bytecode executes on a custom stack-based VM. No libraries, no magic — every stage is hand-written.
 
